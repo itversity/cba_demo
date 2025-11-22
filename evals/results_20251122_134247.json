@@ -1,0 +1,398 @@
+{
+  "overall_accuracy": 0.13,
+  "overall_citation": 0.11,
+  "total_tests": 15,
+  "passed_tests": 2,
+  "failed_tests": 13,
+  "pass_rate": 13.3,
+  "results": [
+    {
+      "test_id": "simple_fact_1",
+      "query": "What's the MPG of the Prius?",
+      "response": "The Toyota Prius achieves 58 MPG in the city and 53 MPG on the highway. [Source: Toyota_Prius_Specifications.pdf]",
+      "overall_score": 0.95,
+      "accuracy": {
+        "score": 1.0,
+        "explanation": "✓ Found 2/2 key facts: 58 MPG city, 53 MPG highway\n✓ Correct model mentioned: Prius",
+        "found_facts": [
+          "58 MPG city",
+          "53 MPG highway"
+        ],
+        "missing_facts": [],
+        "partial_matches": {},
+        "model_mentioned": true
+      },
+      "citation": {
+        "score": 0.85,
+        "explanation": "✓ Found 3 citation(s): Source: Toyota_Prius_Specifications.pdf, Toyota_Prius_Specifications.pdf\n  ... and 1 more\n✓ Citations match expected source: Toyota_Prius_Specifications\n⚠ Citation format is inconsistent",
+        "citations_found": [
+          "Source: Toyota_Prius_Specifications.pdf",
+          "Toyota_Prius_Specifications.pdf",
+          "Toyota_Prius_Specifications"
+        ],
+        "matches_expected": true,
+        "format_consistent": false
+      },
+      "passed": true
+    },
+    {
+      "test_id": "simple_fact_2",
+      "query": "How much horsepower does the Camry V6 have?",
+      "response": "The Camry V6 engine produces 301 HP. [Source: Toyota_Camry_Specifications.pdf]",
+      "overall_score": 0.95,
+      "accuracy": {
+        "score": 1.0,
+        "explanation": "✓ Found 1/1 key facts: 301 HP\n✓ Correct model mentioned: Camry",
+        "found_facts": [
+          "301 HP"
+        ],
+        "missing_facts": [],
+        "partial_matches": {},
+        "model_mentioned": true
+      },
+      "citation": {
+        "score": 0.85,
+        "explanation": "✓ Found 3 citation(s): Source: Toyota_Camry_Specifications.pdf, Toyota_Camry_Specifications\n  ... and 1 more\n✓ Citations match expected source: Toyota_Camry_Specifications\n⚠ Citation format is inconsistent",
+        "citations_found": [
+          "Source: Toyota_Camry_Specifications.pdf",
+          "Toyota_Camry_Specifications",
+          "Toyota_Camry_Specifications.pdf"
+        ],
+        "matches_expected": true,
+        "format_consistent": false
+      },
+      "passed": true
+    },
+    {
+      "test_id": "simple_fact_3",
+      "query": "What is the starting price of the RAV4?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: $28,000\n✗ Model not mentioned: RAV4",
+        "found_facts": [],
+        "missing_facts": [
+          "$28,000"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "comparison_1",
+      "query": "Which Toyota has the best fuel economy?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: Prius, 58 MPG\n✗ Model not mentioned: Prius",
+        "found_facts": [],
+        "missing_facts": [
+          "Prius",
+          "58 MPG"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "comparison_2",
+      "query": "Compare the horsepower of the Highlander hybrid vs the gasoline version",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: Hybrid: 243 HP, Gasoline: 295 HP\n✗ Model not mentioned: Highlander",
+        "found_facts": [],
+        "missing_facts": [
+          "Hybrid: 243 HP",
+          "Gasoline: 295 HP"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "filtering_1",
+      "query": "Show me AWD models under $35k",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: RAV4, $28,000-$36,000\n✗ Model not mentioned: RAV4",
+        "found_facts": [],
+        "missing_facts": [
+          "RAV4",
+          "$28,000-$36,000"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "filtering_2",
+      "query": "Which Toyota vehicles have hybrid options?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0,
+        "explanation": "✗ Missing facts: Camry, Corolla, Highlander, Prius, RAV4",
+        "found_facts": [],
+        "missing_facts": [
+          "Camry",
+          "Corolla",
+          "Highlander",
+          "Prius",
+          "RAV4"
+        ],
+        "partial_matches": {},
+        "model_mentioned": true
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "multi_constraint_1",
+      "query": "7-seater SUV with good towing capacity",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: Highlander, 3 rows, up to 8 passengers\n✗ Model not mentioned: Highlander",
+        "found_facts": [],
+        "missing_facts": [
+          "Highlander",
+          "3 rows",
+          "up to 8 passengers"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "multi_constraint_2",
+      "query": "Electric vehicle with at least 200 miles of range",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: bZ4X, 252 miles FWD, 228 miles AWD\n✗ Model not mentioned: bZ4X",
+        "found_facts": [],
+        "missing_facts": [
+          "bZ4X",
+          "252 miles FWD",
+          "228 miles AWD"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "edge_case_1",
+      "query": "Does Corolla have a plug-in hybrid?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: No, Corolla only has regular hybrid\n✗ Model not mentioned: Corolla",
+        "found_facts": [],
+        "missing_facts": [
+          "No",
+          "Corolla only has regular hybrid"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "edge_case_2",
+      "query": "What is the towing capacity of the Camry?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: Not specified, Not designed for towing\n✗ Model not mentioned: Camry",
+        "found_facts": [],
+        "missing_facts": [
+          "Not specified",
+          "Not designed for towing"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "price_range_1",
+      "query": "What Toyota trucks are available under $30k?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: Tacoma SR, Starting at $28,000\n✗ Model not mentioned: Tacoma",
+        "found_facts": [],
+        "missing_facts": [
+          "Tacoma SR",
+          "Starting at $28,000"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "tech_features_1",
+      "query": "Which Toyotas have wireless Apple CarPlay?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0,
+        "explanation": "✗ Missing facts: Highlander, RAV4, bZ4X",
+        "found_facts": [],
+        "missing_facts": [
+          "Highlander",
+          "RAV4",
+          "bZ4X"
+        ],
+        "partial_matches": {},
+        "model_mentioned": true
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "specific_trim_1",
+      "query": "What's the price difference between Prius and Prius Prime?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: Prius: $28,000, Prius Prime: $32,000, $4,000 difference\n✗ Model not mentioned: Prius",
+        "found_facts": [],
+        "missing_facts": [
+          "Prius: $28,000",
+          "Prius Prime: $32,000",
+          "$4,000 difference"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    },
+    {
+      "test_id": "electric_range_1",
+      "query": "What's the all-electric range of the RAV4 Prime?",
+      "response": "I don't have information about that. Please check the Toyota specifications.",
+      "overall_score": 0.0,
+      "accuracy": {
+        "score": 0.0,
+        "explanation": "✗ Missing facts: 42 miles, electric-only range\n✗ Model not mentioned: RAV4 Prime",
+        "found_facts": [],
+        "missing_facts": [
+          "42 miles",
+          "electric-only range"
+        ],
+        "partial_matches": {},
+        "model_mentioned": false
+      },
+      "citation": {
+        "score": 0.0,
+        "explanation": "✗ No citations found in response",
+        "citations_found": [],
+        "matches_expected": false,
+        "format_consistent": false
+      },
+      "passed": false
+    }
+  ]
+}

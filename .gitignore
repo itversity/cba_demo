@@ -1,0 +1,56 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+*.env
+.env.local
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ChromaDB / Vector Database
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Python package
+*.egg-info/
+dist/
+build/
+
+# Test results
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Logs
+*.log
+logs/
+
+# Evaluation results (optional - comment out if you want to track them)
+# evals/results_*.json
+
