@@ -1,0 +1,26 @@
+# Toyota Vehicle Specifications AI Assistant - Dependencies
+
+# Core Framework
+streamlit>=1.28.0
+
+# Google Cloud AI Platform
+google-cloud-aiplatform
+vertexai
+
+# Vector Database
+chromadb
+
+# LangChain Framework
+langchain
+langchain-google-vertexai
+langchain-community
+
+# Document Processing
+pypdf
+
+# Tokenization
+tiktoken
+
+# Environment Management
+python-dotenv
+
